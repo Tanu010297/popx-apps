@@ -1,0 +1,100 @@
+.settings-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 667px;
+  background: var(--white);
+}
+
+/* ── Header ── */
+.settings-header {
+  padding: 32px 24px 20px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.settings-heading {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--gray-900);
+}
+
+/* ── Profile row ── */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-100);
+}
+
+/* Avatar */
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+}
+
+.avatar-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.camera-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background: var(--purple);
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.2s;
+}
+
+.camera-btn:hover {
+  background-color: var(--purple-dark);
+}
+
+/* Profile text */
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gray-900);
+}
+
+.profile-email {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+/* ── Divider ── */
+.divider {
+  height: 1px;
+  background: var(--gray-200);
+}
+
+/* ── Bio ── */
+.bio-section {
+  padding: 20px 24px;
+}
+
+.bio-text {
+  font-size: 13px;
+  color: var(--gray-500);
+  line-height: 1.75;
+}

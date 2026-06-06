@@ -1,0 +1,27 @@
+.create-screen {
+  padding-top: 36px;
+  padding-bottom: 32px;
+  overflow-y: auto;
+}
+
+.create-screen .screen-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.required {
+  color: var(--purple);
+  margin-left: 1px;
+}
+
+.create-btn-wrapper {
+  margin-top: auto;
+  padding-top: 24px;
+}
